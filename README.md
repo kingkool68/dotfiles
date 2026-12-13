@@ -57,13 +57,13 @@ When setting up a new Mac, set some sensible macOS defaults:
 
 ### Install Homebrew formulae
 
-When setting up a new Mac install some common [Homebrew](https://brew.sh/) formulae (after installing Homebrew, of course):
+When setting up a new Mac, install the [Homebrew](https://brew.sh/) formulae, casks, and VS Code extensions listed in the `Brewfile` (after installing Homebrew and running `bootstrap.sh`, which copies the `Brewfile` to `~`):
 
 ```bash
-./brew.sh
+brew bundle --file=~/Brewfile
 ```
 
-Some of the functionality of these dotfiles depends on formulae installed by `brew.sh`. If you don’t plan to run `brew.sh`, you should look carefully through the script and manually install any particularly important ones. A good example is Bash/Git completion: the dotfiles use a special version from Homebrew.
+Some of the functionality of these dotfiles depends on formulae in the `Brewfile`, such as `z`. To refresh it from the current machine, run `brew bundle dump --force --file=~/Brewfile` and copy it back into this repo.
 
 ## Thanks to…
 
