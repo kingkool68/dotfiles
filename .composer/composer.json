@@ -1,9 +1,12 @@
 {
     "require": {
-        "squizlabs/php_codesniffer": "*",
-        "wp-coding-standards/wpcs": "^2.3",
-        "phpcompatibility/php-compatibility": "^9.2",
-        "friendsoftwig/twigcs": "^3.2",
-        "dealerdirect/phpcodesniffer-composer-installer": "^0.7.0"
+        "phpcompatibility/phpcompatibility-wp": "*",
+        "wp-coding-standards/wpcs": "^3.0.0",
+        "php-stubs/acf-pro-stubs": "^6.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
     }
 }
