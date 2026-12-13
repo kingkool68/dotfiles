@@ -207,3 +207,7 @@ npm "playwright"
 npm "pnpm"
 npm "sass-migrator"
 npm "wrangler"
+# Menu bar apps (installed manually before; added 2026-12-12)
+cask "itsycal"
+cask "rectangle"
+cask "monitorcontrol"
